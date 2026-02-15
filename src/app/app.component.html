@@ -1,2 +1,12 @@
-<button (click)="cargarDatosPrueba()">Cargar datos</button>
-<router-outlet />
+
+
+
+<!-- Sidebar -->
+<main class="flex h-screen bg-gray-100">
+    <app-sidebar></app-sidebar>
+    <div class="flex-1 p-6">
+        <h1 class="text-2xl font-bold">Bienvenido a The Yum Yum Daily</h1>
+        <router-outlet></router-outlet>
+    </div>
+</main>
+
